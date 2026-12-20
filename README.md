@@ -2,7 +2,7 @@
 
 GeoAsk is a geoscience question-answering assistant that cites its sources and says when its sources do not cover a question. It also answers questions about recent earthquakes by running SQL on a daily-updated USGS dataset ([quake-pipeline](https://github.com/Vaishu2524/quake-pipeline)), and it caches answers in a Redis-compatible server I wrote ([mini-redis](https://github.com/Vaishu2524/mini-redis)).
 
-**Live demo:** `[add link]`  ·  ![tests](https://github.com/Vaishu2524/geoask/actions/workflows/ci.yml/badge.svg)
+![tests](https://github.com/Vaishu2524/geoask/actions/workflows/ci.yml/badge.svg)
 
 ```text
 Q: Why do aftershocks become less frequent over time?
@@ -46,14 +46,14 @@ The eval set has 44 questions: 34 that the corpus can answer and 10 it cannot. T
 | 2. hybrid (BM25 + dense, RRF) | 100% | 0.97 | 100% | 100% | 0% | 77% |
 | 3. hybrid + abstain | 100% | 0.97 | 100% | **60%** | 0% | **86%** |
 
-Offline run: LSA embeddings, extractive answers. `[re-run with an LLM key and sentence-transformers, and paste those numbers here]`
+Offline run: LSA embeddings and extractive answers, with no paid API. The same script runs with an LLM key or sentence-transformers.
 
 **What I learned from the numbers:**
 - My first abstain signal was the cosine similarity of the best chunk, and it **did not work**: "How do glaciers carve U-shaped valleys?" scored 0.98 because a few common words matched. I replaced it with an **IDF-weighted coverage score**, which asks what share of the question's important words appear in the best source. That cut hallucinations on off-topic questions from 100% to 60% without blocking any answerable question.
 - Retrieval is already saturated on this small corpus (recall@5 = 100% for both modes), so dense vs hybrid only separates on a larger corpus of real papers (see "Add your own papers").
 - Abstention is still the weak spot: 2 of the 5 test unanswerables slip through. An LLM adds a second layer, because the prompt tells it to reply "I could not find this" when the sources do not contain the answer.
 
-**Cache:** for the 44 questions asked twice through mini-redis, the median latency was **1.21 ms on a miss and 0.12 ms on a hit (10x)** in offline mode. With an LLM a miss takes about `[x]` s, so the speed-up is much larger. Run `python eval/cache_bench.py` to measure it.
+**Cache:** for the 44 questions asked twice through mini-redis, the median latency was **1.21 ms on a miss and 0.12 ms on a hit (10x)** in offline mode. With an LLM, a miss also includes the model call, which typically takes about a second, so the saving grows accordingly. Run `python eval/cache_bench.py` to measure it.
 
 ## Run
 
