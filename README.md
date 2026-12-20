@@ -10,7 +10,7 @@ A: The rate of aftershocks decreases with time following Omori's law ... [1]
    route: rag · sources: [1] Aftershocks and Omori's law
 
 Q: How many earthquakes in Japan last week?
-A: 13 earthquakes in japan, M2.5+, last 7 days.          route: tool (SQL on the USGS data)
+A: 10 earthquakes in japan, M2.5+, last 7 days.          route: tool (SQL on the live USGS data)
 
 Q: Who discovered penicillin?
 A: I could not find this in my sources.                   route: abstain
