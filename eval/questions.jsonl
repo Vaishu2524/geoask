@@ -1,0 +1,44 @@
+{"question": "Which three kinds of plate boundaries exist?", "answerable": true, "gold_doc": "plate_tectonics", "keywords": ["divergent", "convergent", "transform"]}
+{"question": "What forces drive the motion of tectonic plates?", "answerable": true, "gold_doc": "plate_tectonics", "keywords": ["slab pull", "ridge push"]}
+{"question": "Who proposed the elastic rebound theory?", "answerable": true, "gold_doc": "earthquake_basics", "keywords": ["reid"]}
+{"question": "Why can deep earthquakes only happen inside subducting slabs?", "answerable": true, "gold_doc": "earthquake_basics", "keywords": ["ductile", "hot", "slab"]}
+{"question": "How much more energy does a magnitude 7 release compared with a magnitude 6?", "answerable": true, "gold_doc": "magnitude_scales", "keywords": ["32"]}
+{"question": "Why is the Richter scale not used for very large earthquakes?", "answerable": true, "gold_doc": "magnitude_scales", "keywords": ["saturate"]}
+{"question": "What quantities define the seismic moment?", "answerable": true, "gold_doc": "magnitude_scales", "keywords": ["rigidity", "slip", "area"]}
+{"question": "Why was Mexico City badly damaged in 1985 although the epicenter was far away?", "answerable": true, "gold_doc": "intensity_scales", "keywords": ["lake", "sediment", "soft"]}
+{"question": "How many levels does the Modified Mercalli scale have?", "answerable": true, "gold_doc": "intensity_scales", "keywords": ["twelve", "12", "xii"]}
+{"question": "Which seismic waves cannot travel through liquids?", "answerable": true, "gold_doc": "seismic_waves", "keywords": ["s-wave", "s-waves", "shear"]}
+{"question": "How is the epicenter of an earthquake located using stations?", "answerable": true, "gold_doc": "seismic_waves", "keywords": ["triangulation", "three stations", "p and s"]}
+{"question": "Which type of seismic wave usually causes the most damage?", "answerable": true, "gold_doc": "seismic_waves", "keywords": ["surface"]}
+{"question": "Who discovered the Earth's inner core?", "answerable": true, "gold_doc": "earth_interior", "keywords": ["lehmann"]}
+{"question": "How do we know the outer core is liquid?", "answerable": true, "gold_doc": "earth_interior", "keywords": ["s-wave", "shadow"]}
+{"question": "What does the b-value tell us about a region?", "answerable": true, "gold_doc": "gutenberg_richter", "keywords": ["proportion", "small and large", "close to 1"]}
+{"question": "What is the magnitude of completeness of a catalog?", "answerable": true, "gold_doc": "gutenberg_richter", "keywords": ["mc", "all events", "completeness"]}
+{"question": "How fast does the aftershock rate decay after a mainshock?", "answerable": true, "gold_doc": "aftershocks_omori", "keywords": ["omori", "1/t", "tenth", "decreases"]}
+{"question": "How big is the largest aftershock usually compared with the mainshock?", "answerable": true, "gold_doc": "aftershocks_omori", "keywords": ["1.2", "bath"]}
+{"question": "What is the difference between earthquake prediction and forecasting?", "answerable": true, "gold_doc": "earthquake_prediction", "keywords": ["probability", "forecast"]}
+{"question": "How does earthquake early warning give people time to react?", "answerable": true, "gold_doc": "earthquake_prediction", "keywords": ["p-wave", "p-waves", "seconds"]}
+{"question": "How fast is India moving towards Eurasia?", "answerable": true, "gold_doc": "himalaya", "keywords": ["4 to 5 cm", "5 cm", "cm per year"]}
+{"question": "What was the magnitude of the 2015 Gorkha earthquake?", "answerable": true, "gold_doc": "himalaya", "keywords": ["7.8"]}
+{"question": "Which seismic zone of India is the most severe?", "answerable": true, "gold_doc": "india_seismic_zones", "keywords": ["zone v"]}
+{"question": "Why did the Latur earthquake kill so many people?", "answerable": true, "gold_doc": "india_seismic_zones", "keywords": ["masonry", "vulnerable"]}
+{"question": "What is often the first warning sign that a tsunami is coming?", "answerable": true, "gold_doc": "tsunami", "keywords": ["withdrawal", "sea"]}
+{"question": "Where is India's tsunami warning centre located?", "answerable": true, "gold_doc": "tsunami", "keywords": ["hyderabad", "incois"]}
+{"question": "Why are subduction zone volcanoes explosive?", "answerable": true, "gold_doc": "volcanoes", "keywords": ["viscous", "gas", "silica"]}
+{"question": "What is India's only active volcano?", "answerable": true, "gold_doc": "volcanoes", "keywords": ["barren"]}
+{"question": "How can you tell hematite from other dark minerals?", "answerable": true, "gold_doc": "minerals", "keywords": ["streak", "red"]}
+{"question": "What is the half-life used in radiocarbon dating?", "answerable": true, "gold_doc": "geologic_time", "keywords": ["5730"]}
+{"question": "In a normal fault, which way does the hanging wall move?", "answerable": true, "gold_doc": "faults", "keywords": ["down"]}
+{"question": "What is liquefaction and when does it happen?", "answerable": true, "gold_doc": "liquefaction_landslides", "keywords": ["saturated", "sand", "pore"]}
+{"question": "What property of rock layers creates seismic reflections?", "answerable": true, "gold_doc": "seismic_exploration", "keywords": ["impedance"]}
+{"question": "Which organisation reports earthquakes in India?", "answerable": true, "gold_doc": "seismometers", "keywords": ["national center for seismology", "ncs"]}
+{"question": "What causes the northern lights?", "answerable": false}
+{"question": "Who discovered penicillin?", "answerable": false}
+{"question": "What is the capital of Peru?", "answerable": false}
+{"question": "How does the Indian monsoon form?", "answerable": false}
+{"question": "What is the GDP of India?", "answerable": false}
+{"question": "How do glaciers carve U-shaped valleys?", "answerable": false}
+{"question": "How do coral reefs form?", "answerable": false}
+{"question": "What programming language is used to write Redis?", "answerable": false}
+{"question": "Who won the 2011 cricket world cup?", "answerable": false}
+{"question": "How are diamonds formed in kimberlite pipes?", "answerable": false}
