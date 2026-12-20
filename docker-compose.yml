@@ -1,0 +1,35 @@
+# Teeno projects ek command mein:  docker compose up --build
+# Folder layout:  ./geoask  ./mini-redis  ./quake-pipeline  (teeno repos ek hi parent folder mein)
+services:
+  redis:                                   # Project 2: mini-redis
+    build: ../mini-redis
+    ports: ["6380:6380"]
+    volumes: ["redis-data:/data"]
+
+  api:                                     # Project 3: GeoAsk REST API
+    build: .
+    environment:
+      REDIS_URL: redis://redis:6380/0
+      QUAKE_DATA: /quake/*.parquet
+      GEOASK_LLM: ${GEOASK_LLM:-auto}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-}
+    volumes:
+      - ../quake-pipeline/data/events:/quake:ro   # Project 1 ka data
+    ports: ["8000:8000"]
+    depends_on: [redis]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 30s
+
+  ui:
+    build: .
+    command: ["streamlit", "run", "ui.py", "--server.address", "0.0.0.0"]
+    environment:
+      GEOASK_API: http://api:8000
+    ports: ["8501:8501"]
+    depends_on: [api]
+
+volumes:
+  redis-data:
